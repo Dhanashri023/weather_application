@@ -1,0 +1,82 @@
+body {
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.weather-card {
+    border-radius: 20px;
+}
+
+.weather-icon {
+    width: 120px;
+}
+
+.temp {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.city {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.nav-links a {
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 500;
+}
+/* Shared Background */
+body {
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card Design */
+.weather-card {
+    border-radius: 20px;
+    background: #ffffff;
+}
+
+/* Table Styling */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead th {
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background-color: #f2f9ff;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 20px;
+    padding: 6px 14px;
+}
+
+.btn-warning {
+    color: #000;
+    font-weight: 500;
+}
+
+.btn-danger {
+    font-weight: 500;
+}
+
+/* Headings */
+h3 {
+    font-weight: 600;
+}
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+    h3 {
+        font-size: 20px;
+    }
+}
